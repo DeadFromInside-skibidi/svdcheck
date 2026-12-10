@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "svdcheck"
+version = "0.1.0"
+description = "Pure-Python CMSIS-SVD register/bitfield overlap linter, vendor C header #define verifier, and C23/Rust/Zig codegen"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "DeadFromInside"}]
+keywords = ["cmsis-svd", "svd", "embedded", "bitfields", "stm32", "rust", "zig", "c23", "linter"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Embedded Systems",
+]
+dependencies = []
+
+[project.scripts]
+svdcheck = "svdcheck.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["svdcheck*"]
