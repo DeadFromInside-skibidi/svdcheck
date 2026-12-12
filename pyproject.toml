@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "svdcheck"
-version = "0.1.0"
+version = "0.2.0"
 description = "Pure-Python CMSIS-SVD register/bitfield overlap linter, vendor C header #define verifier, and C23/Rust/Zig codegen"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -28,6 +28,7 @@ dependencies = []
 
 [project.scripts]
 svdcheck = "svdcheck.__main__:main"
+svdcheck-gui = "svdcheck.gui:launch_gui"
 
 [tool.setuptools.packages.find]
 include = ["svdcheck*"]
